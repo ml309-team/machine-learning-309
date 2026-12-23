@@ -1,31 +1,66 @@
-# Contributing
+# إزاي تشارك في الريبو — خطوة بخطوة
 
-Each member owns one part. Work in your own branch and open a pull request.
+الدليل ده للي عمره ما استخدم git ولا GitHub قبل كده. مش محتاج تنزّل أي برنامج على جهازك: كل حاجة هتعملها من موقع GitHub نفسه في المتصفح.
 
-## Branch names
+## الأول: خمس كلمات بس
 
-One branch per person, named `part-N-firstname`:
+- **Repository (ريبو):** الفولدر الكبير اللي فيه المشروع كله على GitHub.
+- **Branch (فرع):** نسخة من الريبو بتاعتك انت لوحدك. أي تعديل بتعمله فيها مش بيوصل للنسخة الأصلية غير لما حد يوافق عليه.
+- **Commit (تسجيل):** إنك تحفظ التعديل اللي عملته مع رسالة صغيرة بتقول عملت إيه.
+- **main:** الفرع الأصلي، اللي فيه الشغل الرسمي.
+- **Pull request (طلب ضم):** طلب إن تعديلاتك اللي في فرعك تتضم للـ main، وده اللي بيتشاف ويتقبل.
+- **Issue:** مكان بتكتب فيه إن فيه مشكلة أو سؤال.
 
-- `part-1-mohamed-hussein`
-- `part-2-mohamed-essam`
-- `part-3-abdullah-hamada`
-- `part-4-abdelaziz-ahmed`
-- `part-5-basant-saleh`
-- `part-6-mariam-mohamed`
+## الخطوة ١: اقبل الدعوة
 
-## What you may change
+هتلاقي في إيميلك رسالة من GitHub فيها إنك اتدعيت للريبو. افتح اللينك ودوس **Accept invitation**.
+مفيش إيميل؟ افتح <https://github.com/notifications> وهتلاقي الدعوة هناك.
 
-- Your own notebook or file.
-- Your own row in the README team table.
+لو مش لاقيها خالص، كلم محمد عصام وهو يبعتهالك تاني.
 
-Nothing else: no one else's notebook, no README prose, no other rows.
+## الخطوة ٢: اعرف فولدرك
 
-## Pull request title
+كل واحد ليه فولدر في `docs/` باسم الجزء بتاعه:
 
-`Part N — <title>`, for example `Part 1 — Data cleaning and exploratory analysis`.
+| الجزء | صاحب الجزء | الفولدر |
+|-------|------------|---------|
+| 1 | محمد حسين | `docs/part-1/` |
+| 2 | محمد عصام | `docs/part-2/` |
+| 3 | عبدالله حمادة | `docs/part-3/` |
+| 4 | عبدالعزيز أحمد | `docs/part-4/` |
+| 5 | بسنت صالح | `docs/part-5/` |
+| 6 | مريم محمد | `docs/part-6/` |
 
-## Rules
+افتح فولدرك، هتلاقي جواه `README.md` مكتوب فيه اسمك وإيه المطلوب منك بالتفصيل.
 
-- Never put passwords or connection strings in a notebook or a file.
-- Do not commit the dataset or its outputs: `online_retail.csv`, `*.xlsx`, `*.joblib`, `*.pkl` are ignored on purpose. The notebooks load the data themselves.
-- Clear a notebook's outputs before committing if they make the diff hard to read.
+## الخطوة ٣: ارفع شغلك
+
+1. ادخل على فولدرك (مثال: `docs/part-3`).
+2. دوس **Add file** فوق على اليمين، وبعدين **Upload files**.
+3. اسحب الصور والملفات بتاعتك، أو دوس **choose your files** واختارهم من جهازك.
+4. تحت، في خانة **Commit changes**، اكتب في أول خانة اسم قصير للتعديل، مثلاً: `part-3: models and tuning`.
+5. مهم: تحت الخانة اختار **Create a new branch for this commit and start a pull request**، وسمّي الفرع: `part-3-abdullah-hamada` (بدّل الرقم والاسم باسمك).
+6. دوس **Propose changes**. كده الفرع اتعمل والـ pull request اتعمل في نفس الخطوة.
+
+لو عايز تكتب نص بدل ما ترفع ملف: **Add file** ثم **Create new file**، سمّي الملف، اكتب، وبعدين نفس الخطوات من ٤.
+
+## الخطوة ٤: اتأكد إن الـ pull request صح
+
+- العنوان لازم يبقى: `Part N — اسم الجزء` (مثال: `Part 3 — Models and tuning`).
+- في الوصف اكتب سطر واحد: إيه اللي ضفته.
+- متغيّرش أي ملف بره فولدرك.
+- لو الصفحة ما فتحتش لوحدها، افتح تبويب **Pull requests** ودوس **New pull request** واختار فرعك.
+
+## الخطوة ٥: لو حصلت مشكلة
+
+- **مش لاقي Add file:** اتأكد إنك داخل بحسابك اللي اتدعيت بيه، وإنك قبلت الدعوة في الخطوة ١.
+- **زرار Propose changes مش شغال:** معناها إن مفيش تعديل لسه؛ اتأكد إنك اخترت الملفات فعلاً.
+- **رسالة عن conflict:** يعني حد تاني عدّل نفس الملف. متحاولش تحلها لوحدك، ابعت لمحمد عصام.
+- **أي حاجة تانية:** كلم محمد عصام على واتساب، أو افتح **Issue** في الريبو واكتب المشكلة.
+
+## قواعد بسيطة
+
+- عدّل بس الملفات اللي جوه فولدرك انت.
+- متحطش باسوردات أو بيانات حقيقية في أي ملف.
+- متحطش ملف البيانات نفسه (`online_retail.csv`) ولا مخرجات الموديل (`*.pkl`, `*.joblib`, `*.xlsx`) — دول متجاهلين عن قصد.
+- لو النوتبوك فيه outputs كتير بتخلي المقارنة صعبة، امسحها قبل الرفع.
