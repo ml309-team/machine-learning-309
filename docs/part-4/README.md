@@ -1,30 +1,26 @@
-# الجزء الرابع — المعالجة والقياس + GMM
+# Part 4 — Preprocessing & Scaling + GMM
 
-**صاحب الجزء:** محمد عصام
-**الموضوع:** المعالجة والقياس (Preprocessing & Scaling) + Gaussian Mixture Model
-**الفرع (branch):** `part-4-preprocessing-scaling`
+**Owner:** Mohamed Essam
+**Topic:** Preprocessing & Scaling + Gaussian Mixture Model
+**Branch:** `part-4-preprocessing-scaling`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- التحويل والقياس: log1p و StandardScaler، وليه من غيرهم المسافات بتتلخبط.
-- ترتيب خطوات المعالجة (pipeline) وإزاي بتتطبق على التدريب والاختبار.
-- معالجة عدم توازن الكلاسات في مسألة التصنيف.
-- GMM: الفرق بينه وبين K-Means، ونوع الـ covariance، واختيار عدد المكونات بـ BIC و AIC.
-- اللي اتغير في النتيجة بعد المعالجة: قبل وبعد.
+- Transformation and scaling: log1p and StandardScaler, and why distances get muddled without them.
+- Pipeline order, and how it applies to training and test.
+- Handling the class imbalance in the classification problem.
+- GMM: how it differs from K-Means, the covariance type, and the number of components chosen with BIC and AIC.
+- What changed in the result after preprocessing: before and after.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![الميزات بعد القياس](figures/scaled_features.png)
-![مكونات GMM](figures/gmm_components.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| المقياس | قبل المعالجة | بعد المعالجة |
+| Metric | Before preprocessing | After preprocessing |
 |---|---|---|
-| ضع اسم المقياس | ضع الرقم | ضع الرقم |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

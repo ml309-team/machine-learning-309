@@ -1,33 +1,26 @@
-# الجزء الأول — البيانات والتحليل الاستكشافي + K-Means
+# Part 1 — Dataset & EDA + K-Means
 
-**صاحب الجزء:** بسنت صالح
-**الموضوع:** البيانات والتحليل الاستكشافي (Dataset & EDA) + K-Means
-**الفرع (branch):** `part-1-dataset-eda`
+**Owner:** Basant Saleh
+**Topic:** Dataset & EDA + K-Means
+**Branch:** `part-1-dataset-eda`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- وصف البيانات: مصدرها (Online Retail من UCI)، عدد السطور، الفترة الزمنية، والأعمدة.
-- تحليل استكشافي للبيانات: توزيع الإيراد والكميات، الدول، العملاء الأكثر شراءً، والمنتجات الأعلى مبيعًا.
-- الرسومات اللي بتوضح شكل البيانات، والمشاكل اللي ظهرت فيها قبل أي تنظيف.
-- K-Means: إزاي بيشتغل، اختيار عدد الكلاسترز بـ elbow و silhouette، وأول تقسيمة للعملاء.
-- اللي اتعلمناه من البيانات والكلاسترز الأولية، وأثره على باقي الأجزاء.
+- Dataset: source (Online Retail, UCI), number of rows, time period, columns.
+- Exploratory analysis: revenue and quantity distributions, countries, top customers, top products.
+- Figures showing the shape of the data and the problems it had before cleaning.
+- K-Means: how it works, choosing the number of clusters with elbow and silhouette, the first split of customers.
+- What the data and the first clusters tell us, and how it affects the other parts.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![توزيع الإيراد](figures/revenue_distribution.png)
-![اختيار عدد الكلاسترز](figures/elbow.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| المقياس | القيمة |
+| Metric | Value |
 |---|---|
-| عدد السطور | ضع الرقم |
-| عدد العملاء | ضع الرقم |
-| عدد الدول | ضع الرقم |
-| عدد الكلاسترز (K-Means) | ضع الرقم |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

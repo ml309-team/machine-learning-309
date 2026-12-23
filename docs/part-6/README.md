@@ -1,31 +1,26 @@
-# الجزء السادس — تقييم الموديل والواجهة + MiniBatch K-Means
+# Part 6 — Model Evaluation & GUI + MiniBatch K-Means
 
-**صاحب الجزء:** محمد حسين
-**الموضوع:** تقييم الموديل والواجهة (Model Evaluation & GUI) + MiniBatch K-Means
-**الفرع (branch):** `part-6-model-evaluation-gui`
+**Owner:** Mohamed Hussein
+**Topic:** Model Evaluation & GUI + MiniBatch K-Means
+**Branch:** `part-6-model-evaluation-gui`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- جدول مقارنة كل الخوارزميات على كل المقاييس: Silhouette و Davies-Bouldin و Calinski-Harabasz للكلاسترينج، و Accuracy و Precision و Recall و F1 و ROC-AUC للتصنيف.
-- Confusion matrix، وفين بالظبط الموديل بيغلط.
-- الموديل النهائي اللي اتختار، وليه هو بالتحديد.
-- الواجهة (GUI): إيه اللي بتعمله، وإزاي بتشغل الموديل، وإزاي تتشغل على جهازك.
-- MiniBatch K-Means: الفرق بينه وبين K-Means العادي في السرعة والنتيجة.
+- Comparison table of every algorithm on every metric: Silhouette, Davies-Bouldin and Calinski-Harabasz for clustering, and Accuracy, Precision, Recall, F1 and ROC-AUC for classification.
+- The confusion matrix, and where the model gets it wrong.
+- The final model chosen, and why that one.
+- The GUI: what it does, how it runs the model, and how to run it on your machine.
+- MiniBatch K-Means: how it differs from plain K-Means in speed and in result.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![مقارنة الموديلات](figures/comparison.png)
-![Confusion matrix](figures/confusion_matrix.png)
-![الواجهة](figures/gui.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| الموديل | Silhouette / F1 | Davies-Bouldin / ROC-AUC |
+| Model | Silhouette / F1 | Davies-Bouldin / ROC-AUC |
 |---|---|---|
-| ضع اسم الموديل | ضع الرقم | ضع الرقم |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

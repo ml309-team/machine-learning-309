@@ -1,29 +1,25 @@
-# الجزء الخامس — تظبيط الهايبرباراميترز + Birch
+# Part 5 — Hyperparameter Tuning + Birch
 
-**صاحب الجزء:** عبدالعزيز احمد
-**الموضوع:** تظبيط الهايبرباراميترز (Hyperparameter Tuning) + Birch
-**الفرع (branch):** `part-5-hyperparameter-tuning`
+**Owner:** Abdelaziz Ahmed
+**Topic:** Hyperparameter Tuning + Birch
+**Branch:** `part-5-hyperparameter-tuning`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- إعدادات كل موديل (hyperparameters) والمدى اللي اتجرب فيه.
-- طريقة التظبيط: GridSearch أو RandomSearch مع cross-validation، وعدد التجارب.
-- أفضل إعدادات لكل موديل، ووقت التشغيل لو متاح.
-- Birch: threshold و branching_factor، والـ CF tree، وليه مناسب للبيانات الكبيرة.
+- Each model's hyperparameters and the range that was tried.
+- Tuning method: GridSearch or RandomSearch with cross-validation, and the number of runs.
+- Best settings per model, and the run time if available.
+- Birch: threshold, branching_factor, the CF tree, and why it suits large data.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![منحنيات التظبيط](figures/tuning.png)
-![نتيجة Birch](figures/birch_clusters.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| الموديل | أفضل إعدادات | المقياس | القيمة |
+| Model | Best settings | Metric | Value |
 |---|---|---|---|
-| ضع اسم الموديل | ضع الإعدادات | ضع المقياس | ضع الرقم |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

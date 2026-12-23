@@ -1,66 +1,67 @@
-# إزاي تشارك في الريبو — خطوة بخطوة
+# How to contribute to this repo, step by step
 
-الدليل ده للي عمره ما استخدم git ولا GitHub قبل كده. مش محتاج تنزّل أي برنامج على جهازك: كل حاجة هتعملها من موقع GitHub نفسه في المتصفح.
+This guide is for someone who has never used git or GitHub before. You do not need to install anything: everything happens on the GitHub website, in your browser.
 
-## الأول: خمس كلمات بس
+## Five words first
 
-- **Repository (ريبو):** الفولدر الكبير اللي فيه المشروع كله على GitHub.
-- **Branch (فرع):** نسخة من الريبو بتاعتك انت لوحدك. أي تعديل بتعمله فيها مش بيوصل للنسخة الأصلية غير لما حد يوافق عليه.
-- **Commit (تسجيل):** إنك تحفظ التعديل اللي عملته مع رسالة صغيرة بتقول عملت إيه.
-- **main:** الفرع الأصلي، اللي فيه الشغل الرسمي.
-- **Pull request (طلب ضم):** طلب إن تعديلاتك اللي في فرعك تتضم للـ main، وده اللي بيتشاف ويتقبل.
-- **Issue:** مكان بتكتب فيه إن فيه مشكلة أو سؤال.
+- **Repository (repo):** the main folder that holds the whole project on GitHub.
+- **Branch:** your own copy of the repo. Changes you make there do not reach the original until someone approves them.
+- **Commit:** saving the change you made, with a short message saying what you did.
+- **main:** the original branch, where the official work lives.
+- **Pull request:** a request for the changes in your branch to be merged into `main`; this is what gets reviewed and accepted.
+- **Issue:** a place to report a problem or ask a question.
 
-## الخطوة ١: اقبل الدعوة
+## Step 1: Accept the invitation
 
-هتلاقي في إيميلك رسالة من GitHub فيها إنك اتدعيت للريبو. افتح اللينك ودوس **Accept invitation**.
-مفيش إيميل؟ افتح <https://github.com/notifications> وهتلاقي الدعوة هناك.
+You will find an email from GitHub saying you were invited to the repo. Open the link and click **Accept invitation**.
 
-لو مش لاقيها خالص، كلم محمد عصام وهو يبعتهالك تاني.
+No email? Open <https://github.com/notifications> and the invitation will be there.
 
-## الخطوة ٢: اعرف فولدرك
+If you cannot find it at all, message Mohamed Essam and he will send it again.
 
-كل واحد ليه فولدر في `docs/` باسم الجزء بتاعه:
+## Step 2: Find your folder
 
-| الجزء | صاحب الجزء | الفولدر |
-|-------|------------|---------|
-| 1 | محمد حسين | `docs/part-1/` |
-| 2 | محمد عصام | `docs/part-2/` |
-| 3 | عبدالله حمادة | `docs/part-3/` |
-| 4 | عبدالعزيز أحمد | `docs/part-4/` |
-| 5 | بسنت صالح | `docs/part-5/` |
-| 6 | مريم محمد | `docs/part-6/` |
+Every member has a folder in `docs/` named after their part:
 
-افتح فولدرك، هتلاقي جواه `README.md` مكتوب فيه اسمك وإيه المطلوب منك بالتفصيل.
+| Part | Owner | Folder |
+|-------|-------|--------|
+| 1 | Basant Saleh | `docs/part-1/` |
+| 2 | Abdullah Hamada | `docs/part-2/` |
+| 3 | Mariam Mohamed | `docs/part-3/` |
+| 4 | Mohamed Essam | `docs/part-4/` |
+| 5 | Abdelaziz Ahmed | `docs/part-5/` |
+| 6 | Mohamed Hussein | `docs/part-6/` |
 
-## الخطوة ٣: ارفع شغلك
+Open your folder: the `README.md` inside it has your name and exactly what your part has to contain.
 
-1. ادخل على فولدرك (مثال: `docs/part-3`).
-2. دوس **Add file** فوق على اليمين، وبعدين **Upload files**.
-3. اسحب الصور والملفات بتاعتك، أو دوس **choose your files** واختارهم من جهازك.
-4. تحت، في خانة **Commit changes**، اكتب في أول خانة اسم قصير للتعديل، مثلاً: `part-3: models and tuning`.
-5. مهم: تحت الخانة اختار **Create a new branch for this commit and start a pull request**، وسمّي الفرع: `part-3-abdullah-hamada` (بدّل الرقم والاسم باسمك).
-6. دوس **Propose changes**. كده الفرع اتعمل والـ pull request اتعمل في نفس الخطوة.
+## Step 3: Upload your work
 
-لو عايز تكتب نص بدل ما ترفع ملف: **Add file** ثم **Create new file**، سمّي الملف، اكتب، وبعدين نفس الخطوات من ٤.
+1. Open your folder (for example `docs/part-3`).
+2. Click **Add file** at the top right, then **Upload files**.
+3. Drag in your figures and files, or click **choose your files** and pick them from your machine.
+4. At the bottom, in the **Commit changes** box, write a short name for the change in the first field, for example: `part-3: models and tuning`.
+5. Important: below that field, choose **Create a new branch for this commit and start a pull request**, and name the branch `part-3-mariam-mohamed` (swap in your own part number and name).
+6. Click **Propose changes**. That creates the branch and the pull request in one step.
 
-## الخطوة ٤: اتأكد إن الـ pull request صح
+If you want to write text instead of uploading a file: **Add file**, then **Create new file**, name the file, write it, then follow the same steps from 4.
 
-- العنوان لازم يبقى: `Part N — اسم الجزء` (مثال: `Part 3 — Models and tuning`).
-- في الوصف اكتب سطر واحد: إيه اللي ضفته.
-- متغيّرش أي ملف بره فولدرك.
-- لو الصفحة ما فتحتش لوحدها، افتح تبويب **Pull requests** ودوس **New pull request** واختار فرعك.
+## Step 4: Check the pull request
 
-## الخطوة ٥: لو حصلت مشكلة
+- The title must be `Part N — <part name>` (for example `Part 3 — Feature Engineering + DBSCAN`).
+- In the description, write one line saying what you added.
+- Do not change any file outside your own folder.
+- If the page did not open on its own, open the **Pull requests** tab, click **New pull request**, and choose your branch.
 
-- **مش لاقي Add file:** اتأكد إنك داخل بحسابك اللي اتدعيت بيه، وإنك قبلت الدعوة في الخطوة ١.
-- **زرار Propose changes مش شغال:** معناها إن مفيش تعديل لسه؛ اتأكد إنك اخترت الملفات فعلاً.
-- **رسالة عن conflict:** يعني حد تاني عدّل نفس الملف. متحاولش تحلها لوحدك، ابعت لمحمد عصام.
-- **أي حاجة تانية:** كلم محمد عصام على واتساب، أو افتح **Issue** في الريبو واكتب المشكلة.
+## Step 5: If something goes wrong
 
-## قواعد بسيطة
+- **No Add file button:** check that you are signed in with the account that was invited, and that you accepted the invitation in Step 1.
+- **Propose changes does nothing:** that means there is no change yet; make sure you actually selected the files.
+- **A message about a conflict:** someone else edited the same file. Do not try to fix it yourself; message Mohamed Essam.
+- **Anything else:** message Mohamed Essam on WhatsApp, or open an **Issue** in the repo describing the problem.
 
-- عدّل بس الملفات اللي جوه فولدرك انت.
-- متحطش باسوردات أو بيانات حقيقية في أي ملف.
-- متحطش ملف البيانات نفسه (`online_retail.csv`) ولا مخرجات الموديل (`*.pkl`, `*.joblib`, `*.xlsx`) — دول متجاهلين عن قصد.
-- لو النوتبوك فيه outputs كتير بتخلي المقارنة صعبة، امسحها قبل الرفع.
+## Simple rules
+
+- Only edit the files inside your own folder.
+- Never put passwords or real data in any file.
+- Do not commit the dataset itself (`online_retail.csv`) or the model outputs (`*.pkl`, `*.joblib`, `*.xlsx`); they are ignored on purpose.
+- If your notebook has a lot of outputs that make it hard to compare, clear them before uploading.
