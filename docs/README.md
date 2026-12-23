@@ -1,14 +1,14 @@
-# أجزاء المشروع
+# Project parts
 
-الريبو متقسم على ستة أجزاء، وكل عضو ليه فولدر خاص بيه. كل فولدر جواه `README.md` مكتوب فيه اسم صاحبه وإيه المطلوب منه بالتفصيل.
+The repo is split into six parts, one folder per member. Each folder's `README.md` says who owns it and what goes in it.
 
-| # | العضو | الجزء | الفولدر |
-|---|-------|------|---------|
-| 1 | بسنت صالح | البيانات والتحليل الاستكشافي (Dataset & EDA) + K-Means | [`part-1/`](part-1/) |
-| 2 | عبدالله حماده | تنظيف البيانات (Data Cleaning) + Agglomerative | [`part-2/`](part-2/) |
-| 3 | مريم محمد | هندسة الميزات (Feature Engineering) + DBSCAN | [`part-3/`](part-3/) |
-| 4 | محمد عصام | المعالجة والقياس (Preprocessing & Scaling) + GMM | [`part-4/`](part-4/) |
-| 5 | عبدالعزيز احمد | تظبيط الهايبرباراميترز (Hyperparameter Tuning) + Birch | [`part-5/`](part-5/) |
-| 6 | محمد حسين | تقييم الموديل والواجهة (Model Evaluation & GUI) + MiniBatch K-Means | [`part-6/`](part-6/) |
+| # | Member | Part | Folder |
+|---|--------|------|--------|
+| 1 | Basant Saleh | Dataset & EDA + K-Means | [`part-1/`](part-1/) |
+| 2 | Abdullah Hamada | Data Cleaning + Agglomerative | [`part-2/`](part-2/) |
+| 3 | Mariam Mohamed | Feature Engineering + DBSCAN | [`part-3/`](part-3/) |
+| 4 | Mohamed Essam | Preprocessing & Scaling + GMM | [`part-4/`](part-4/) |
+| 5 | Abdelaziz Ahmed | Hyperparameter Tuning + Birch | [`part-5/`](part-5/) |
+| 6 | Mohamed Hussein | Model Evaluation & GUI + MiniBatch K-Means | [`part-6/`](part-6/) |
 
-الطريقة كاملة في [CONTRIBUTING.md](../CONTRIBUTING.md).
+The full process is in [CONTRIBUTING.md](../CONTRIBUTING.md).

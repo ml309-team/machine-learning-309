@@ -1,33 +1,26 @@
-# الجزء الثاني — تنظيف البيانات + Agglomerative
+# Part 2 — Data Cleaning + Agglomerative
 
-**صاحب الجزء:** عبدالله حماده
-**الموضوع:** تنظيف البيانات (Data Cleaning) + Agglomerative Clustering
-**الفرع (branch):** `part-2-data-cleaning`
+**Owner:** Abdullah Hamada
+**Topic:** Data Cleaning + Agglomerative Clustering
+**Branch:** `part-2-data-cleaning`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- خطوات التنظيف بالترتيب، وعدد السطور اللي اتشالت في كل خطوة وليه.
-- الفواتير الملغية، والكميات والأسعار السالبة، والقيم الناقصة، والعملاء من غير كود.
-- جدول قبل وبعد التنظيف: عدد السطور، عدد العملاء، عدد الدول.
-- Agglomerative Clustering: طريقة الربط (linkage)، والـ dendrogram، وإزاي اتحدد عدد الكلاسترز.
-- مقارنة سريعة بين نتيجة Agglomerative ونتيجة K-Means من الجزء الأول.
+- Cleaning steps in order, rows removed at each step, and why.
+- Cancelled invoices, negative quantities and prices, missing values, customers with no ID.
+- Before-and-after table: rows, customers, countries.
+- Agglomerative Clustering: linkage, dendrogram, how the number of clusters was chosen.
+- Quick comparison with the K-Means result from Part 1.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![قبل التنظيف](figures/before.png)
-![بعد التنظيف](figures/after.png)
-![dendrogram](figures/dendrogram.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| المقياس | قبل التنظيف | بعد التنظيف |
+| Metric | Before cleaning | After cleaning |
 |---|---|---|
-| عدد السطور | ضع الرقم | ضع الرقم |
-| عدد العملاء | ضع الرقم | ضع الرقم |
-| عدد الدول | ضع الرقم | ضع الرقم |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

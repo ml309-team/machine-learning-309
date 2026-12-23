@@ -1,33 +1,26 @@
-# الجزء الثالث — هندسة الميزات + DBSCAN
+# Part 3 — Feature Engineering + DBSCAN
 
-**صاحب الجزء:** مريم محمد
-**الموضوع:** هندسة الميزات (Feature Engineering) + DBSCAN
-**الفرع (branch):** `part-3-feature-engineering`
+**Owner:** Mariam Mohamed
+**Topic:** Feature Engineering + DBSCAN
+**Branch:** `part-3-feature-engineering`
 
-## إيه اللي لازم يبقى في الجزء ده
+## What goes in this part
 
-- بناء RFM من المعاملات: الخمس ميزات وليه هما دول.
-- ميزات إضافية: عدد الأوردرات، ومدة التعامل مع العميل، وتنوع المنتجات.
-- ميزات التصنيف من أول أوردر للعميل بس، عشان مايحصلش تسريب (leakage).
-- القيم الشاذة: نسبتها، والقرار اللي اتاخد، وأثره على النتيجة.
-- DBSCAN: اختيار eps و min_samples، والنقط اللي اتعرفت كضجيج (noise)، وليه DBSCAN مناسب أو مش مناسب لبيانات العملاء.
+- RFM from the transactions: the five features and why these five.
+- Extra features: number of orders, how long the customer has been with us, product variety.
+- Classification features from the customer's first order only, so there is no leakage.
+- Outliers: share, the decision taken, and its effect on the result.
+- DBSCAN: choosing eps and min_samples, the points labelled noise, and whether it suits customer data.
 
-## الصور
+## Figures
 
-حط صورك في فولدر `figures/` جوه نفس الفولدر ده، وبعدين اكتبها هنا كده:
+Put your figures in a `figures/` folder inside this folder, then reference them here.
 
-![توزيع RFM](figures/rfm_distributions.png)
-![القيم الشاذة](figures/outliers.png)
-![نتيجة DBSCAN](figures/dbscan_clusters.png)
+## Results and numbers
 
-## النتايج والأرقام
-
-| المقياس | القيمة |
+| Metric | Value |
 |---|---|
-| عدد العملاء بعد بناء الميزات | ضع الرقم |
-| عدد الميزات | ضع الرقم |
-| نسبة الضجيج في DBSCAN | ضع النسبة |
 
-## طريقة التسليم
+## Submit
 
-اتبع الخطوات في [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Follow the steps in [CONTRIBUTING.md](../../CONTRIBUTING.md).

@@ -30,6 +30,6 @@ Both notebooks run end to end on Google Colab with nothing installed, and locall
 
 Every member has their own folder under `docs/`, named after their part, with a `README.md` inside saying exactly what that part has to contain. Nobody edits anyone else's folder.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) is the step-by-step, in Arabic, for someone who has never used git: accept the invitation, open your folder, upload your files, commit to a branch named after your part, open a pull request, and what to do if you get stuck.
+[CONTRIBUTING.md](CONTRIBUTING.md) is the step-by-step guide, for someone who has never used git: accept the invitation, open your folder, upload your files, commit to a branch named after your part, open a pull request, and what to do if you get stuck.
 
 The dataset and the fitted artifacts are not committed. Both notebooks load the dataset themselves, and `.gitignore` keeps `online_retail.csv`, `*.xlsx`, `*.joblib` and `*.pkl` out of the repository.
